@@ -69,8 +69,6 @@ Amritsar Group of Colleges
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KrishnaPassi1818&show_icons=true&theme=tokyonight&hide_border=true"/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=KrishnaPassi1818&theme=tokyonight&hide_border=true"/>
 
 </p>
