@@ -58,25 +58,6 @@ Learning: `React` `Node.js` `MongoDB`
 
 ---
 
-## 📂 Featured Projects
-
-🔹 **Stock Price Analysis System**  
-C++ application using DSA concepts like arrays, vectors, queues and sorting algorithms to analyze stock data.
-
-🔹 **Pandemic Impact Analysis**  
-Python-based data analysis pipeline with visualization and rule-based predictions.
-
-🔹 **Online Shopping System**  
-Console-based C++ project implementing OOP concepts for product and order management.
-
-🔹 **College Database Management System**  
-SQL-based relational database project demonstrating joins, queries and data modeling.
-
-🔹 **Banker's Algorithm Visual Simulator**  
-Python simulation of deadlock avoidance in operating systems with visualization.
-
----
-
 ## 📚 Education
 
 **B.Tech – Computer Science Engineering**  
@@ -98,8 +79,8 @@ Amritsar Group of Colleges
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: *(Add your LinkedIn link here)*
-- 📧 Email: *(Add your email here)*
+- 💼 LinkedIn: *https://linkedin.com/in/krishna-passi-36a147260*
+- 📧 Email: *krishnapassi92@gmail.com*
 
 ---
 
